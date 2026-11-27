@@ -30,9 +30,9 @@
 	import type { Character } from '../../data';
 	import BarCell from './BarCell.svelte';
 
-	let characters = [...defaultCharacters];
+	let characters = $state([...defaultCharacters]);
 
-	const maxLevel = characters.reduce((previousMax: number, character) => Math.max(previousMax, character.level || 1), 1);
+	const maxLevel = defaultCharacters.reduce((previousMax: number, character) => Math.max(previousMax, character.level || 1), 1);
 
 	const getClassName = (item: any) => classes.find(characterClass => characterClass.id === item.classID)?.name || '';
 
@@ -194,8 +194,10 @@
 		},
 	]
 
+	// svelte-ignore non_reactive_update
 	let infoItem: Character | null = null;
 	let infoModal: HTMLDialogElement;
+	// svelte-ignore non_reactive_update
 	let notesItem: Character | null = null;
 	let notesModal: HTMLDialogElement;
 

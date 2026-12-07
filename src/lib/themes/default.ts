@@ -78,22 +78,13 @@ export const defaultTheme: DataTableTheme = {
 				override: 'inline-flex items-center',
 			},
 			th: {
-				override: 'px-1',
+				override: 'bg-surface-100 px-1 sticky top-0 z-10',
 			},
-			titleSpan: {},
-		},
-		row: {
-			tr: {},
 		},
 		table: {
 			table: {
-				override: 'table-fixed',
+				override: 'table-fixed border-separate border-spacing-0',
 			},
-			tbody: {},
-			thead: {
-				override: 'sticky top-0 z-10',
-			},
-			theadTR: {},
 		},
 	},
 }

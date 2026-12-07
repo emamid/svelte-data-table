@@ -27,9 +27,6 @@ export const iconifyTheme: DataTableTheme = {
 				icon: 'ic:sharp-keyboard-arrow-down',
 				width: '24px',
 			},
-			th: {
-				override: 'h-8',
-			},
 		},
 	},
 }

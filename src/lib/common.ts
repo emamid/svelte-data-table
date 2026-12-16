@@ -1,5 +1,8 @@
 import { getContext } from 'svelte';
-import type { Component } from 'svelte';
+import type {
+	Component,
+	Snippet,
+} from 'svelte';
 
 import { get } from 'lodash';
 
@@ -248,6 +251,15 @@ export type DataTableTheme = {
 
 type Theme = DataTableColumnTheme & DataTableTheme;
 
+interface CellSnippetProps {
+	column: ColumnConfig,
+	item: any,
+	isFocused: boolean,
+	baseClass: string,
+}
+
+type CellSnippet = Snippet;
+
 /**
  * Configuration options for a grid column
  * @typedef {object} ColumnConfig
@@ -273,6 +285,7 @@ export interface ColumnConfig {
 	canFocus?: boolean;
 	canSort?: boolean;
 	cellRenderer?: CellRenderer;
+	cellSnippet?: CellSnippet;
 	focusComponent?: Component<any, any, any>;
 	focusComponentConfig?: Record<string, any>;
 	id?: string;

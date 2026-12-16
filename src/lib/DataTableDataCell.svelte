@@ -139,7 +139,14 @@
 		ondragstart={dragStart}
 		ondrop={drop}
 	>
-		{#if column.viewComponent}
+		{#if column.cellSnippet}
+			{@render column.cellSnippet({
+				column,
+				item,
+				isFocused: isCellFocused,
+				baseClass: baseTDClass,
+			})}
+		{:else if column.viewComponent}
 			<column.viewComponent
 				{column}
 				{item}

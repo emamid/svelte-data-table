@@ -251,7 +251,7 @@ export type DataTableTheme = {
 
 type Theme = DataTableColumnTheme & DataTableTheme;
 
-interface CellSnippetProps {
+export interface CellSnippetProps {
 	baseClass: string;
 	column: ColumnConfig;
 	dataTableContext: DataTableContext;
@@ -259,7 +259,7 @@ interface CellSnippetProps {
 	item: any;
 }
 
-type CellSnippet = Snippet<CellSnippetProps[]>;
+type CellSnippet = Snippet<[CellSnippetProps]>;
 
 /**
  * Configuration options for a grid column

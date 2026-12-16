@@ -141,11 +141,11 @@
 	>
 		{#if column.cellSnippet}
 			{@render column.cellSnippet({
+				baseClass: baseTDClass,
 				column,
 				dataTableContext: context,
-				item,
 				isFocused: isCellFocused,
-				baseClass: baseTDClass,
+				item,
 			})}
 		{:else if column.viewComponent}
 			<column.viewComponent

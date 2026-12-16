@@ -142,6 +142,7 @@
 		{#if column.cellSnippet}
 			{@render column.cellSnippet({
 				column,
+				dataTableContext: context,
 				item,
 				isFocused: isCellFocused,
 				baseClass: baseTDClass,

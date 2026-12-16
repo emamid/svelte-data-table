@@ -252,13 +252,14 @@ export type DataTableTheme = {
 type Theme = DataTableColumnTheme & DataTableTheme;
 
 interface CellSnippetProps {
-	column: ColumnConfig,
-	item: any,
-	isFocused: boolean,
-	baseClass: string,
+	baseClass: string;
+	column: ColumnConfig;
+	dataTableContext: DataTableContext;
+	isFocused: boolean;
+	item: any;
 }
 
-type CellSnippet = Snippet;
+type CellSnippet = Snippet<CellSnippetProps[]>;
 
 /**
  * Configuration options for a grid column
